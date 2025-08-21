@@ -1,0 +1,41 @@
+{
+  "header": {
+    "logo": "assets/images/logo-icon.png",
+    "menu": [
+      { "title": "Trang chủ", "link": "/" },
+      { "title": "Danh sách dự án", "link": "#roadmap" },
+      { "title": "Đánh giá người dùng", "link": "#products" }
+    ],
+    "cta": {
+      "text": "Liên hệ với tôi",
+      "link": "#plans"
+    }
+  },
+  "hero": {
+    "title": "Giải pháp đồ án chuyên nghiệp",
+    "subtitle": "Nền tảng hỗ trợ sinh viên làm đồ án website, app, mobile...",
+    "buttonText": "Liên hệ tư vấn"
+  },
+  "roadmap": [
+    { "title": "Nền tảng Web", "desc": "HTML / CSS / JS / TS" },
+    { "title": "Front-End", "desc": "ReactJS" },
+    { "title": "Back-End", "desc": "NodeJS + Express" },
+    { "title": "Database", "desc": "MongoDB / MySQL" },
+    { "title": "Triển khai", "desc": "Docker / Server" }
+  ],
+  "products": ["Sản phẩm 1", "Sản phẩm 2", "Sản phẩm 3", "Sản phẩm 4"],
+  "plans": [
+    { "price": "75K", "desc": "1 CPU / 1GB RAM" },
+    { "price": "100K", "desc": "2 CPU / 2GB RAM" },
+    { "price": "130K", "desc": "3 CPU / 4GB RAM" },
+    { "price": "300K", "desc": "6 CPU / 8GB RAM" }
+  ],
+  "gallery": [
+    "https://doanwebsite.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdjh1ruskj%2Fimage%2Fupload%2Fv1744138735%2Fuploads%2Fkyx0jli8gfmczvrnaytw.jpg&w=384&q=75",
+    "https://doanwebsite.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdjh1ruskj%2Fimage%2Fupload%2Fv1744138735%2Fuploads%2Fkyx0jli8gfmczvrnaytw.jpg&w=384&q=75",
+    "https://doanwebsite.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdjh1ruskj%2Fimage%2Fupload%2Fv1744138735%2Fuploads%2Fkyx0jli8gfmczvrnaytw.jpg&w=384&q=75",
+    "https://doanwebsite.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdjh1ruskj%2Fimage%2Fupload%2Fv1744138735%2Fuploads%2Fkyx0jli8gfmczvrnaytw.jpg&w=384&q=75",
+    "https://doanwebsite.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdjh1ruskj%2Fimage%2Fupload%2Fv1744138735%2Fuploads%2Fkyx0jli8gfmczvrnaytw.jpg&w=384&q=75",
+    "https://doanwebsite.com/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdjh1ruskj%2Fimage%2Fupload%2Fv1744138735%2Fuploads%2Fkyx0jli8gfmczvrnaytw.jpg&w=384&q=75"
+  ]
+}
